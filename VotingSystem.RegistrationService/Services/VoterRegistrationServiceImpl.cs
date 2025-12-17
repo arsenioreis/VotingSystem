@@ -1,7 +1,7 @@
 ﻿using System.Security.Cryptography;
 using System.Threading.Tasks;
 using Grpc.Core;
-using VotingSystem;
+using VotingSystem.Registration;
 
 public class VoterRegistrationServiceImpl : VoterRegistrationService.VoterRegistrationServiceBase
 {

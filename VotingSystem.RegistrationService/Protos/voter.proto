@@ -1,7 +1,7 @@
 
 syntax = "proto3";
 
-option csharp_namespace = "VotingSystem";
+option csharp_namespace = "VotingSystem.Registration";
 
 package voting;
 
